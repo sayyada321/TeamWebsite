@@ -7,13 +7,15 @@
 body {
     font-family: Arial, sans-serif;
     background: #f4f6fb;
-    color: #222;
+    color: #333;
+    line-height: 1.6;
 }
 
 header {
     background: #263b63;
     color: white;
-    padding: 22px 40px;
+   padding: 25px 40px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -23,6 +25,12 @@ nav a {
     color: white;
     text-decoration: none;
     margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #a9c7ff;
 }
 
 main {
