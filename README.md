@@ -6,8 +6,8 @@ SPM Assignment 3, BSSE 7th Semester, Riphah International University, Sahiwal Ca
 
 | Name | Roll / CMS ID | GitHub username | Member | Branches |
 |------|---------------|-----------------|--------|----------|
-| Sayyada | BSSE-0017 | sayyada321 | 1 (Lead) | feature/navbar, feature/styling, feature/title-1, docs/readme |
-| Naba Rashid | BSSE-0028 | nabarashid15 | 2 | feature/about-section, feature/team-section, feature/title-2 |
+| Sayyada | BSSE--0017 | sayyada321 | 1 (Lead) | feature/navbar, feature/styling, feature/title-1, docs/readme |
+| Naba Rashid | BSSE--0028 | nabarashid15 | 2 | feature/about-section, feature/team-section, feature/title-2 |
 
 ## About the project
 
