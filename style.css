@@ -1,4 +1,4 @@
- {
+  * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -58,4 +58,16 @@ main p {
 main p {
     max-width: 650px;
     margin: 0 auto;
+}
+footer {
+    background: #263b63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 5px 0;
 }
