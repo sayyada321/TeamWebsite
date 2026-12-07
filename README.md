@@ -16,6 +16,8 @@ We practised Git and GitHub collaboration through branches, commits, pull reques
 
 ## Evidence
 
-docs/evidence/merge-editor.png
+## Evidence
 
-docs/evidence/terminal-run.png
+[Merge Editor Screenshot](docs/evidence/merge-editor.png)
+
+[Terminal Run Screenshot](docs/evidence/terminal-run.png)
